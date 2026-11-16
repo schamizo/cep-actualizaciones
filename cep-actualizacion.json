@@ -1,6 +1,6 @@
 {
- "version": "3.6.0",
- "archivo": "cep-3.6.0.neu",
- "sha256": "3c6ab0c08762df1e2ddc600725f7b182f17341b2aa47f1d197c0e5adebfd91ce",
- "notas": "Mapa real de empresas"
+ "version": "3.6.1",
+ "archivo": "cep-3.6.1.neu",
+ "sha256": "a22730bdeb5ecd7c23150ccc3b3dab2742a0085e1eb8338a3c631a90264fd800",
+ "notas": "Revisión completa: corregidos 4 fallos"
 }
