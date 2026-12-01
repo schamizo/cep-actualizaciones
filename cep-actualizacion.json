@@ -1,6 +1,6 @@
 {
- "version": "3.7.0",
- "archivo": "cep-3.7.0.neu",
- "sha256": "2da1aaddbc5e42c0c4c0809f45d311c610bc235d1b223d0cc4322f666734bf5a",
- "notas": "Agenda, observaciones e inspecciones con fecha, CNAE, gráfico"
+ "version": "3.8.0",
+ "archivo": "cep-3.8.0.neu",
+ "sha256": "063c90e5557b68efb694de8a6ac8829b8dfefa6426ed9d3e81a9d8eee24e0dfe",
+ "notas": "Contactos, editar observaciones, ruta con orden y horas, hoja de ruta en Word, mapa real"
 }
